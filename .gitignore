@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+output/
+data/
+DTSC13-301 Jashanveer Pabla 14075461 Ass1.ipynb
+DTSC13-301 Jashanveer Pabla 14075461 Ass1 - personalized.ipynb
+class_tutorial_credit_default.ipynb

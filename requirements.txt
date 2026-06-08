@@ -1,0 +1,13 @@
+tensorflow>=2.16
+pandas
+numpy
+matplotlib
+jupyter
+ipykernel
+nbconvert
+nbclient
+ucimlrepo
+keras-tuner
+requests
+openpyxl
+xlrd
